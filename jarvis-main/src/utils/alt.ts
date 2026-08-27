@@ -1,0 +1,1 @@
+export const alt = "jarvis AI studio tech startup intelligent softwar AI software development company";

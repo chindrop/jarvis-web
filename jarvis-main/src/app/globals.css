@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background-color: #ffffff;
+  --color-primary-color: #C2FF60;
+  --color-secondary-color: #008000;
+  --color-text-color: #FFFFFF;
+  --color-footer-color:#121314;
+  --color-footer-logo-color:#27292B;
+  --font-kavoon: 'Kavoon', cursive;
+}
+
+ :root {
+  --background-color: #000000;
+  --font-poppins: 'Poppins', sans-serif; 
+  --font-kavoon: 'Kavoon', cursive;
+  --text-color: #FFFFFF;
+}
+
+html, body {
+  font-family: var(--font-poppins);
+  color: var(--text-color);
+  scroll-behavior: smooth;
+  background-color: var(--background-color);
+  @apply w-screen overflow-x-hidden
+}
+
+.heading_text {
+  @apply text-[clamp(2rem,4vw,56px)]
+}
+
+.glass {
+  background: rgba( 27, 39, 21, 0.1 );
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4.5px );
+}
+
+
+.error {
+  border: 2px solid red;
+}
